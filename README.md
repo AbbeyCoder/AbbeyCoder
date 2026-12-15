@@ -19,7 +19,7 @@ on sustainable ships and digital shipping.
 ## What I'm building
 
 - **[Voyage Fuel & Emissions Log](https://github.com/AbbeyCoder/voyage-fuel-emissions-log)**
-  *(link goes live when the repository is published)* — a browser tool that
+  ([live demo](https://abbeycoder.github.io/voyage-fuel-emissions-log/)) — a browser tool that
   turns vessel noon-report CSV data into a clear account of fuel use and
   tank-to-wake CO₂ emissions, with anomaly flags for days that deserve a
   second look. It also carries a real-data section I built from public
@@ -29,17 +29,25 @@ on sustainable ships and digital shipping.
   sources and limits kept in the repository so anyone can re-run it and
   get the same numbers. No dependencies, unit-tested calculations,
   methodology stated plainly on the page.
-- **Meta Front-End Developer capstone** — the assessed project from my
-  professional certificate, kept here as the record of where the web work
-  started.
+- **[Little Lemon Restaurant Website](https://github.com/AbbeyCoder/Coursera-Front-End-Developer-Capstone-Project)**
+  ([live demo](https://abbeycoder.github.io/Coursera-Front-End-Developer-Capstone-Project/)) —
+  my Meta Front-End Developer capstone: a React restaurant site with menu,
+  testimonials and a table-reservation flow.
+- **Sample websites** (fictional businesses, labelled as samples):
+  [marine services](https://abbeycoder.github.io/marine-services-sample/),
+  [logistics](https://abbeycoder.github.io/logistics-sample/), and a
+  [product catalogue](https://abbeycoder.github.io/product-catalogue-sample/)
+  with search, filters and naira prices.
 
 ## Tools I work with
 
-JavaScript, React, HTML and CSS; data analysis with spreadsheets and
-dashboards; and the older toolkit — main engines, auxiliary systems, and a
-noon report read carefully.
+JavaScript, React, HTML and CSS for the web; Excel, SQL, Power BI and
+Python for data analysis (taught in the TWDP Data Analysis programme,
+2026); and the older toolkit — main engines, auxiliary systems, and a
+noon report read carefully. I also maintain and upgrade existing websites
+on demand — prices, new products, images.
 
 ## Elsewhere
 
-- Portfolio: _link to be added_
+- Portfolio: https://abbeycoder.github.io/
 - LinkedIn: _link to be added_
