@@ -1,8 +1,10 @@
 # Abiodun Emmanuel Bambe
 
-Marine engineer by training, front-end developer by trade, and increasingly
-interested in the ground where the two meet: ships, fuel, data, and the
-software that makes sense of them.
+Marine Engineer | Front-End Developer | Data Analyst.
+
+Marine engineer by training, front-end developer by trade, and a data
+analyst who works across industries — with ships, fuel and ports as a
+specialty, not a boundary.
 
 I hold a B.Eng in Marine Engineering (Second Class Honours, Upper Division)
 from the Federal University of Petroleum Resources, Effurun, Nigeria. I served
@@ -11,7 +13,9 @@ Apapa — watch-keeping, and repair, maintenance and overhaul work on main
 engines, pumps and generators. I am a Corporate Member of the Nigerian
 Institution of Marine Engineers and Naval Architects (NIMENA).
 
-Since then I have worked as a front-end developer, completed Meta's Front-End
+Before the cadetship I completed my NYSC service year teaching mathematics
+at Erin Osun Community High School, Osun State (2016–2017). Since then I
+have worked as a front-end developer, completed Meta's Front-End
 Developer Professional Certificate, and studied data analysis. My aim now is
 postgraduate study in naval architecture and ocean engineering, with a focus
 on sustainable ships and digital shipping.
@@ -43,7 +47,8 @@ on sustainable ships and digital shipping.
 
 JavaScript, React, HTML and CSS for the web; Excel, SQL, Power BI and
 Python for data analysis (taught in the TWDP Data Analysis programme,
-2026); and the older toolkit — main engines, auxiliary systems, and a
+2026); AutoCAD for engineering drawing; Microsoft Office (Excel,
+PowerPoint, Word); and the older toolkit — main engines, auxiliary systems, and a
 noon report read carefully. I also maintain and upgrade existing websites
 on demand — prices, new products, images.
 
